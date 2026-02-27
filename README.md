@@ -1,16 +1,21 @@
-## Hi there 👋
+# Wes Luan
 
-<!--
-**wluans/wluans** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
+Backend developer in training focused on Python and backend architecture.
 
-Here are some ideas to get you started:
+### Current Focus
+- Python fundamentals
+- Data Structures and Algorithms
+- REST API development
+- Databases (SQL)
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 2026 Goals
+- Build production-ready backend systems
+- Master API architecture
+- Strengthen problem-solving skills
+
+### Main Stack
+- Python
+- FastAPI (future focus)
+- PostgreSQL
